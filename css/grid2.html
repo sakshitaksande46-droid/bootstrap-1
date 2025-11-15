@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            background: black;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 200px;
+            gap: 10px;
+            width: 90%;
+            max-width: 1000px;
+            color: f0f0f0;
+            
+
+        }
+
+        .grid-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+         img.item1 {
+            grid-column: 1 / span 1;
+            grid-row: 1 / span 1;
+            height: 300px;
+            width: 250px;
+        }
+
+        img.item2 {
+  grid-column: 2 /span 1;
+  grid-row: 1 / span 1;
+  height: 300px;
+  width: 250px;
+}
+    img.item3 {
+            grid-column: 3 / span 1;
+            grid-row: 1 / span 2;
+            height: 412px;
+            width: 255px;
+        }
+
+       img.item4 {
+            grid-column: 4 / span 1;
+            grid-row: 1 / span 1;
+            height: 200px;
+        width: 250px; 
+
+        }
+        img.item5 {
+            grid-column: 1 / span 1;
+            grid-row: 2/ span 1;
+            height: 100px;
+        width: 120px; 
+         margin-top: 100px;
+        
+
+        }
+        img.item6 {
+            grid-column: 1/ span 1;
+            grid-row: 2/ span 1;
+            height: 100px;
+        width: 120px; 
+        margin-top: 100px;
+        margin-left: 130px;
+        
+        }
+        img.item7 {
+            grid-column: 2 / span 1;
+            grid-row: 2/ span 1;
+            height: 420px;
+  width: 250px;
+   margin-top: 100px;
+        }
+        img.item8 {
+            grid-column: 4 / span 1;
+            grid-row: 2/ span 1;
+            height: 100px;
+        width: 100px; 
+        height: 200px;
+        width: 250px;
+        
+        }
+        img.item9 {
+            grid-column: 1/ span 1;
+            grid-row: 3/ span 1; 
+            height: 100px;
+         width: 120px; 
+         margin-top: 1px; 
+        
+        }
+        img.item10 {
+            grid-column: 1/ span 1;
+            grid-row: 3/ span 1;
+            height: 100px;
+        width: 120px; 
+        margin-left: 130px; 
+        }
+
+     img.item11 {
+            grid-column: 1 / span 1;
+            grid-row: 3/ span 1;
+            height: 200px;
+        width: 252px; 
+         margin-top: 110px;
+     }  
+     img.item12 {
+        grid-column: 3/ span 2;
+            grid-row: 3/ span 1;
+             height: 309px;
+        width: 513px; 
+     } 
+     
+        
+        
+    </style>
+</head>
+
+<body>
+    <div class="grid-container">
+        <img src="https://i.pinimg.com/1200x/34/69/7b/34697bca4dfdafa2d56d3ba779aa7320.jpg" class="item1">
+        <img src="https://i.pinimg.com/474x/05/bc/e5/05bce57817e8573dbdad04c148c97aea.jpg" class="item2">
+        <img src="https://i.pinimg.com/1200x/1b/ca/f1/1bcaf12e07ccb0bc6f54b869fd02952b.jpg" class="item3">
+        <img src="https://i.pinimg.com/1200x/db/e6/14/dbe61467598a34dc1b363374526dcad8.jpg" class="item4">
+       <img src="https://i.pinimg.com/1200x/62/d8/ae/62d8ae7e11b546d41f6bf1a520abc007.jpg" class="item5">
+       <img src="https://i.pinimg.com/736x/ff/bb/c5/ffbbc5e7246b007106f477576609dcf6.jpg" class="item6">
+    <img src="https://i.pinimg.com/736x/2b/6b/d6/2b6bd69f98b370bdb4c4fbd37ad93d0f.jpg" class="item7">
+    <img src="https://i.pinimg.com/1200x/a6/b9/1e/a6b91e46831b78ca0e34f5a79fc29e7c.jpg" class="item8">
+    <img src="https://i.pinimg.com/1200x/1a/ad/bc/1aadbcd7a8b13d34f1c29dc37afe5525.jpg" class="item9">
+        <img src="https://i.pinimg.com/736x/48/15/1c/48151cb86d3c131030d0fad8093bcbdf.jpg" class="item10">
+        <img src="https://i.pinimg.com/1200x/75/00/a6/7500a6eed7a852dd4ec448b3296d4a20.jpg" class="item11">
+        <img src="https://i.pinimg.com/1200x/77/6c/9e/776c9ea9ce3e1f4209bf4ebf3b809e6c.jpg" class="item12">
+    </div> 
+</body>
+</html>

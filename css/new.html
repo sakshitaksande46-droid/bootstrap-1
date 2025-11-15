@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(150deg,rgb(83, 6, 110),rgb(87, 3, 52));
+    
+}
+img {
+    height: 300px;
+    width: 200px;
+    border-radius: 15px;
+    border: 4px double black;
+}
+
+.container{
+    position: relative ;
+    width: 200px;
+    height: 300px;
+    transform-style: preserve-3d;
+    animation: animate 20s linear infinite;
+
+}
+@keyframes animate {
+    0%
+    {
+transform: perspective(1000px) rotateY(0deg);
+    }
+  100% {
+    transform: perspective(1000px)rotateY(360deg);
+  }      
+    
+}
+span{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    transform-style: preserve-3d;
+    transform: rotateY(calc(var(--i)*45deg))translateZ(400px);
+    -webkit-box-reflect: below 2px linear-gradient(transparent,transparent,rgba(4,4,4,0.267));
+}
+    </style>
+</head>
+<body>
+<div class="container">
+    <span style="--i:1"><img src="https://i.pinimg.com/736x/20/af/51/20af51e5530ac54e1c56dd8f9987e9c6.jpg"></span>
+    <span style="--i:2"><img src="https://i.pinimg.com/1200x/2b/9d/06/2b9d065b28d14679a40c1bc3d50bd72e.jpg"></span>
+    <span style="--i:3"><img src="https://i.pinimg.com/1200x/03/4b/a9/034ba9f512283ab03f835b9814f8d394.jpg"></span>
+    <span style="--i:4"><img src="https://i.pinimg.com/736x/68/2e/10/682e101cab4defa7ab5898da6303a2bd.jpg"></span>
+    <span style="--i:5"><img src="https://i.pinimg.com/736x/56/9d/05/569d05fd06c64c5343025b41d6c99cfb.jpg"></span>
+    <span style="--i:6"><img src="https://i.pinimg.com/736x/e6/a0/10/e6a010a371b792a973f6f1468c78120e.jpg"></span>
+    <span style="--i:7"><img src="https://i.pinimg.com/1200x/00/73/c7/0073c75b03e1e4a6f2427c01930b3d4b.jpg"></span>
+    <span style="--i:8"><img src="https://i.pinimg.com/736x/79/a7/5c/79a75ca19c667c90c8e525f29370a68c.jpg"></span>
+</div>
+</body>
+</html>

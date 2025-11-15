@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+ body {
+            font-family: Arial, sans-serif;
+            background: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+             background-image: url("https://i.pinimg.com/736x/39/5a/6d/395a6d1c964912fbd4f2418889ba6ce5.jpg");
+             background-repeat: no-repeat;
+            background-size: cover;
+            
+        }
+
+        .container {
+            display: flex;
+            height: 70vh;
+            width: 100vh;
+            background-color: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-radius: 30px;
+            overflow: hidden;
+        }
+        .form-left{
+            
+            padding: 40px;
+            color: #000;
+            width: 80%;
+        }
+        .form-right input[ type="text; text"],
+        .form-right input[type="email; mobile number"],
+        .form-right input[type="password ; confirm password"]{
+        Width:100%;
+        padding:10px ;
+        margin: 30px 0px;
+        border-radius:10px ;
+        border:2px solid navajowhite ;
+        background-color:white ;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: rgb(245, 10, 10);
+            color: white;
+            cursor: pointer;
+            margin-left: 150px;
+        }
+        
+        button:hover {
+            background: rgb(51, 51, 240);
+        }
+         .form-left-pannel {
+            flex: 1;
+            background-image: url("https://i.pinimg.com/1200x/77/4c/24/774c2487a9b89c59467e82cc3f509369.jpg");
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+            
+        }
+        .social-icons{
+            
+            padding: 10px;
+            cursor: pointer;
+            gap:10px;
+            margin-left: 5px;
+        }
+        .social-icons img {
+            width: 20px;
+            height: 20px;
+            
+        }
+
+
+        
+ 
+        </style>
+    </head>
+    <body>
+        
+
+        <div class="container">
+
+            <div class="form-left-pannel">
+            </div>
+        
+        <div class="form-right">
+            <h1 style="font-size:larger; margin-left: 35px;">Get your free Bumble account now</h1>
+            <p style="font-size: small; margin-left: 35px;">Let's get you all set up so you can verify your psesonal</p>
+            <label style="margin-left:35px ;" for="fname">First Name</label>
+            <label style="margin-left:100px ;" for="lname">Last Name</label><br>
+            <input  style="margin-left:35px ;"type="text" id="fname" name="fname">
+            <input style="margin-left:10px ;"   type="text" id="lname" name="lname"><br><br>
+
+            <label style="margin-left:35px ;" for="fname">Phone Number</label>
+            <label  style="margin-left:70px ;" for="lname">Email</label><br>
+            <input  style="margin-left:35px ;"type="tel">
+            <input style="margin-left:10px ;" type="email"><br><br>
+
+            <label style="margin-left:35px ;" for="fname">Password</label>
+            <label style="margin-left:110px ;" for="lname">Confirm Password</label><br>
+            <input  style="margin-left:35px ;" type="password">
+            <input  style="margin-left:10px ;"type="password"><br><br><br>
+
+            <div class="show" style="margin-left: 35px;">
+                <input type="checkbox" id="show-pass">
+                <label for="show-pass"> Yes, I want to recive crowdraise emails</label><br><br>
+                <input type="checkbox" id="show-pass">
+                <label for="show-pass"> I agree to all the<span style="color: skyblue;">Terms, Privacy Policy</span>and <span
+                        style="color: skyblue;">Fees.</span></label><br><br>
+            </div>
+            <div class="buttons">
+                <button type="submit" class="Submit">Create Account</button>
+            </div> <br>
+            <div class="social-icons" style="text-align: center;">
+                <img src="images/google_icon-removebg-preview.png" alt="Google">
+                <img src="images/Instagram_icon-removebg-preview.png" alt="instagram">
+            
+                <img src="images/facebook_icon-removebg-preview.png" alt="facebook">
+            <img src="images/download (6).png">
+            </div>
+</div>
+        
+            
+        </div>
+
+    </body>
+</html>

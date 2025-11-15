@@ -1,0 +1,365 @@
+                                                                                         Operators in C
+_______________________________________
+_______________________________________
+
+
+Operators are the basic components of C programming. They are symbols that represent some kind of operation, such as mathematical, relational, bitwise, conditional, or logical computations, which are to be performed on values or variables. The values and variables used with operators are called operands.
+
+
+Example:
+
+#include <stdio.h>
+int main() {
+ 
+    // Expression for getting sum
+    int sum = 10 + 20;
+ 
+    printf("%d", sum);
+    return 0;
+}
+
+Output
+30
+___________________________________________________________________________________________________________________________________________________________________________________________
+Unary, Binary and Ternary Operators
+_____________________________________________________________________________
+
+On the basis of the number of operands they work on, operators can be classified into three types :
+
+Unary Operators: Operators that work on single operand.
+Example: Increment( ++) , Decrement(--)
+
+Binary Operators: Operators that work on two operands.
+Example: Addition (+), Subtraction( -) , Multiplication (*)
+
+Ternary Operators: Operators that work on three operands.
+Example: Conditional Operator( ? : )
+____________________________________________________________________________________________________________________________________________________________________________________________
+Types of Operators in C
+_________________________________________
+
+C language provides a wide range of built in operators that can be classified into 6 types based on their functionality:
+
+Arithmetic Operators
+__________________________________________
+The arithmetic operators are used to perform arithmetic/mathematical operations on operands. There are 9 arithmetic operators in C language:
+
+
+
+
+#include <stdio.h>
+​
+int main() {
+​
+    int a = 25, b = 5;
+​
+    // using operators and printing results
+    printf(" %d\n", a + b);
+    printf(" %d\n", a - b);
+    printf(" %d\n", a * b);
+    printf("= %d\n", a / b);
+    printf("a % b = %d\n", a % b);
+    printf(" %d\n", +a);
+    printf(" %d\n", -a);
+    printf(" %d\n", a++);
+    printf("%d\n", a--);
+​
+    return 0;
+}
+
+Output
+a + b = 30
+a - b = 20
+a * b = 125
+a / b = 5
+a % b = 0
++a = 25
+-a = -25
+a++ = 25
+a-- = 26
+____________________________________________________________________________________________________________________________________________________________________________________________
+Relational Operators
+______________________
+The relational operators in C are used for the comparison of the two operands. All these operators are binary operators that return true or false values as the result of comparison.
+
+
+
+
+#include <stdio.h>
+​
+int main() {
+    int a = 25, b = 5;
+​
+    // using operators and printing results
+    printf(" %d\n", a < b);
+    printf(" %d\n", a > b);
+    printf(" %d\n", a <= b);
+    printf(" %d\n", a >= b);
+    printf(" %d\n", a == b);
+    printf(" %d\n", a != b);
+​
+    return 0;
+}
+
+Output
+a < b  : 0
+a > b  : 1
+a <= b: 0
+a >= b: 1
+a == b: 0
+a != b : 1
+Here, 0 means false and 1 means true.
+____________________________________________________________________________________________________________________________________________________________________________________________
+Logical Operator
+______________________
+Logical Operators are used to combine two or more conditions/constraints or to complement the evaluation of the original condition in consideration. The result of the operation of a logical operator is a Boolean value either true or false.
+
+Symbol
+
+Operator	Description
+Syntax
+
+&&
+
+Logical AND	Returns true if both the operands are true.
+a && b
+
+||
+
+Logical OR	Returns true if both or any o f the operand is true.
+a || b
+
+!
+
+Logical NOT	Returns true if the operand is false.
+!a
+
+
+
+
+#include <stdio.h>
+​
+int main() {
+    int a = 25, b = 5;
+​
+    // using operators and printing results
+    printf(" %d\n", a && b);
+    printf(" %d\n", a || b);
+    printf(" %d\n", !a);
+​
+    return 0;
+}
+
+Output
+a && b : 1
+a || b : 1
+!a: 0
+___________________________________________________________________________________________________________________________________________________________________________
+Bitwise Operators
+___________________
+The Bitwise operators are used to perform bit-level operations on the operands. The operators are first converted to bit-level and then the calculation is performed on the operands.
+
+Note: Mathematical operations such as addition, subtraction, multiplication, etc. can be performed at the bit level for faster processing.
+
+Symbol
+
+Operator	Description
+Syntax
+
+&
+
+Bitwise AND	Performs bit-by-bit AND operation and returns the result.	a & b
+|
+
+Bitwise OR	Performs bit-by-bit OR operation and returns the result.	a | b
+^
+
+Bitwise XOR	Performs bit-by-bit XOR operation and returns the result.	a ^ b
+~
+
+Bitwise First Complement	Flips all the set and unset bits on the number.	~a
+<<
+
+Bitwise Leftshift	Shifts bits to the left by a given number of positions; multiplies the number by 2 for each shift.	a << b
+>>
+
+Bitwise Rightshilft	Shifts bits to the right by a given number of positions; divides the number by 2 for each shift.	a >> b
+
+
+
+#include <stdio.h>
+​
+int main() {
+    int a = 25, b = 5;
+​
+    // using operators and printing results
+    printf(" %d\n", a & b);
+    printf(" %d\n", a | b);
+    printf(" %d\n", a ^ b);
+    printf(" %d\n", ~a);
+    printf(" %d\n", a >> b);
+    printf(" %d\n", a << b);
+​
+    return 0;
+}
+
+Output
+a & b: 1
+a | b: 29
+a ^ b: 28
+~a: -26
+a >> b: 0
+a << b: 800
+____________________________________________________________________________________________________________________________________________________________________________________________
+Assignment Operators
+______________________
+Assignment operators are used to assign value to a variable. The left side operand of the assignment operator is a variable and the right side operand of the assignment operator is a value. The value on the right side must be of the same data type as the variable on the left side otherwise the compiler will raise an error.
+
+The assignment operators can be combined with some other operators in C to provide multiple operations using single operator. These operators are called compound operators.
+
+Symbol
+
+Operator	Description
+Syntax
+___________________________________________________________________________________________________________________________
+=
+
+Simple Assignment	Assign the value of the right operand to the left operand.
+a = b
+__________________________________________________________________________________________________________________________
++=
+
+Plus and assign	Add the right operand and left operand and assign this value to the left operand.
+a += b
+___________________________________________________________________________________________________________________________
+-=
+
+Minus and assign	Subtract the right operand and left operand and assign this value to the left operand.
+a -= b
+___________________________________________________________________________________________________________________________
+*=
+
+Multiply and assign	Multiply the right operand and left operand and assign this value to the left operand.
+a *= b
+____________________________________________________________________________________________________________________________
+/=
+
+Divide and assign	Divide the left operand with the right operand and assign this value to the left operand.
+a /= b
+____________________________________________________________________________________________________________________________
+%=
+
+Modulus and assign	Assign the remainder in the division of left operand with the right operand to the left operand.
+a %= b
+____________________________________________________________________________________________________________________________
+&=
+
+AND and assign	Performs bitwise AND and assigns this value to the left operand.
+a &= b
+_____________________________________________________________________________________________________________________________
+|=
+
+OR and assign	Performs bitwise OR and assigns this value to the left operand.
+a |= b
+_______________________________________________________________________________________________________________________________
+^=
+
+XOR and assign	Performs bitwise XOR and assigns this value to the left operand.
+a ^= b
+_________________________________________________________________________________________________________________________________
+>>=
+
+Rightshift and assign	Performs bitwise Rightshift and assign this value to the left operand.
+a >>= b
+_________________________________________________________________________________________________________________________________
+<<=
+
+Leftshift and assign	Performs bitwise Leftshift and assign this value to the left operand.
+a <<= b
+
+__________________________________________________________________________________________________________________________________________________________________________
+
+
+#include <stdio.h>
+​
+int main() {
+    int a = 25, b = 5;
+​
+    // using operators and printing results
+    printf(" %d\n", a = b);
+    printf(" %d\n", a += b);
+    printf(" %d\n", a -= b);
+    printf(" %d\n", a *= b);
+    printf(" %d\n", a /= b);
+    printf(" %d\n", a %= b);
+    printf(" %d\n", a &= b);
+    printf(" %d\n", a |= b);
+    printf(" %d\n", a ^= b);
+    printf(" %d\n", a >>= b);
+    printf(" %d\n", a <<= b);
+​
+    return 0;
+}
+
+Output
+a = b: 5
+a += b: 10
+a -= b: 5
+a *= b: 25
+a /= b: 5
+a %= b: 0
+a &= b: 0
+a |= b: 5
+a ^= b: 0
+a >>= b: 0
+a <<= b: 0
+___________________________________________________________________________________________________________________________________________________________________________
+Increment and Decrement Operators
+__________________________________________________________________
+
+They are unary operators, meaning they act on a single variable.
+
+Operator	Meaning	Example	Equivalent To
+++	Increment operator	a++ or ++a	a = a + 1
+--	Decrement operator	a-- or --a	a = a - 1
+
+These are used to increase or decrease the value by 1.
+
+🔸 Types: Pre and Post
+
+Type	Example	Action	Explanation
+Pre-Increment	++a	Increase first, then use	a is increased first, and the new value is used in the expression
+Post-Increment	a++	Use first, then increase	a is used first, and then increased
+Pre-Decrement	--a	Decrease first, then use	Decreases before use
+Post-Decrement	a--	Use first, then decrease	Uses first, then decreases
+✅ Example in C
+#include <stdio.h>
+int main() {
+    int a = 5, b;
+
+    b = ++a; // pre-increment
+    printf("After ++a: a = %d, b = %d\n", a, b);
+
+    a = 5;
+    b = a++; // post-increment
+    printf("After a++: a = %d, b = %d\n", a, b);
+
+    a = 5;
+    b = --a; // pre-decrement
+    printf("After --a: a = %d, b = %d\n", a, b);
+
+    a = 5;
+    b = a--; // post-decrement
+    printf("After a--: a = %d, b = %d\n", a, b);
+
+    return 0;
+}
+
+
+Output:
+
+After ++a: a = 6, b = 6
+After a++: a = 6, b = 5
+After --a: a = 4, b = 4
+After a--: a = 4, b = 5
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width:90vh ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #6464d0;
+}
+.container{
+    
+    display: flex;
+    width: 20rem;
+    height: 25rem;
+    position: relative;
+    cursor: pointer;
+    border-radius: 10px;
+   
+}
+.card{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-image: url("https://i.pinimg.com/1200x/6f/2d/d3/6f2dd38c42c94785f87cab82ec0b53f5.jpg");
+    background-size: cover;
+    transition: 1s;
+    border-radius: 10px;
+    box-shadow: 0 10px 10px ;
+}
+.container:hover .card{
+    transform: perspective(20px) rotatex(2deg) translateY(-50px);
+}
+.bird{
+    width: 20rem;
+    height: 20rem;
+    position: absolute;
+    background-image: url("images/bird\ image.png" );
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+    animation: animate 0.2s linear infinite;
+    animation-play-state: paused !important;
+}
+.container:hover .bird
+{
+    animation-play-state: running !important;
+    transform: translateY(-200px) translateY(-10px);
+}
+@keyframes animate{
+    from{
+        background-image: url("images/bird\ image.png" );
+    }
+    To{
+      background-image: url("images/download\ \(5\).png")
+    }
+}
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="card"></div>
+            <div class="bird"></div>
+        </div>
+    </body>
+</html>

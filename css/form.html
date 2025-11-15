@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://i.pinimg.com/736x/39/5a/6d/395a6d1c964912fbd4f2418889ba6ce5.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+
+        .form {
+            width: 400px;
+            padding: 25px 30px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: aqua;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            margin-bottom: 12px;
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .gender {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 0 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+-
+        .Submit {
+            background-color: aqua;
+        }
+
+        .Reset {
+            background-color: aqua;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="form">
+    <div class="form-right"></div>
+    <h1>Lo</h1>
+
+    <div class="form-left"></div>
+        <h1>Student Registration</h1>
+
+        <label>User Name</label>
+        <input type="text" placeholder="Enter your user name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Mobile No.</label>
+        <input type="tel" placeholder="Enter Your Mobile number" required>
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Address</label>
+        <input type="text" placeholder="Enter your address" required>
+
+        <label>City</label>
+        <input type="text" placeholder="Enter your city name" required>
+
+        
+
+        <div class="buttons">
+            <button type="submit" class="Submit">Submit</button>
+            <button type="reset" class="Reset">Reset</button>
+        </div>
+    </div>
+</body>
+</html>

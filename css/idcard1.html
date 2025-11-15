@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .id-card {
+            width: 250px;
+            height: 400px;
+            border-radius: 5px;
+            border: 15px solid lightgray;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            margin: 40px;
+        }
+
+        
+        .front {
+            background: linear-gradient(to right, rgb(1, 84, 1) 20%, white 10%);
+            padding: 10px;
+            text-align: center;
+        }
+
+        .front .company-name {
+            color: darkgreen;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .front .slogan {
+            font-weight: 400;
+            font-size: 10px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .photo-container {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 10px auto;
+            border-radius: 50%;
+            border: 5px solid green;
+            overflow: hidden;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .title {
+            font-size: 25px;
+            font-weight: 250;
+            text-align: center;
+        }
+
+        .title2 {
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .details {
+            font-size: 13px;
+            line-height: 1.4;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .sign {
+            text-align: center;
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        .line {
+            text-align: center;
+            color: 5px black;
+        }
+
+        
+        .back {
+            background: linear-gradient(to top, rgb(1, 84, 1)  30%, white 60%);
+            color: black;
+            padding: 10px;
+            height: 400px;
+            width: 250px;
+            text-align: center;
+        
+        }
+
+        .back .company-name {
+            color: darkgreen;
+            font-weight: 600;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .back .first {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+        .back .last {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .terms {
+            color: green;
+            font-weight: bold;
+            margin: 10px 0 5px 0;
+            text-align: center;
+        }
+
+        .back p {
+            font-size: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact {
+            color: green;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .back .info {
+            font-size: 12px;
+            text-align: center;
+            margin: 3px 0;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="id-card front">
+        <div class="company-name"> 🟢 YOURLOGO</div>
+        <div style="color: black;" class="slogan">YOUR SLOGAN HERE</div>
+        <div class="photo-container">
+            <img src="https://i.pinimg.com/1200x/eb/2b/c8/eb2bc8ee9af1e14eb6862f00031a9540.jpg" alt="Profile Photo" />
+        </div>
+        <div class="title">John Doe</div>
+        <div class="title2">Job Position</div><br>
+        <div class="details">
+            <div>Join : 01-01-2018</div>
+            <div>Expire: 12-2018</div><br>
+            <div class="sign">Signature:</div>
+            <div class="line">_________________________</div>
+        </div>
+    </div>
+
+    
+    <div class="id-card back">
+        <div class="company-name"> 🟢 YOURLOGO</div>
+        <div style="font-size: 10px;">YOUR SLOGAN HERE</div><br>
+        <div class="first">John Doe</div>
+        <div class="last">Job Position</div>
+        <div class="terms">Terms and Conditions:</div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p><br>
+        <div class="contact">Contact Us:</div>
+        <div class="info">+00 111 222 333</div>
+        <div class="info">company@gmail.com</div>
+        <div class="info">Main St,012,NY</div><br>
+        <div  style="margin: center ;"  class="line">_________________________</div>
+    </div>
+</body>
+
+</html>

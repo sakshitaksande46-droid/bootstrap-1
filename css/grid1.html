@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: lemonchiffon;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 200px;
+            gap: 10px;
+            width: 90%;
+            max-width: 1000px;
+            color: f0f0f0;
+            height: 80vh;
+        }
+
+        .grid-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid black;
+        }
+
+
+        img.item1 {
+            grid-column: 1/SPAN 1;
+            grid-row: 1 / span 1;
+           
+        }
+
+        img.item2 {
+            grid-column: 2 /span 1;
+            grid-row: 1 /span 1;
+           
+        }
+
+        .item3 {
+            grid-column: 3/ span 1;
+            grid-row: 1 / span 2;
+        }
+
+        .item4 {
+            grid-column: 4/ span 1 ;
+            grid-row: 1 /span 1;
+        }
+        img.item5{
+            grid-column: 1/span 2;
+            grid-row: 2/span 1;
+            height: 200px;
+            margin-bottom: 20px;
+            }
+            img.item7{
+                grid-column: 2/span 1;
+                grid-row: 3/ span 1;
+                height: 200px;
+               
+            }
+
+            .item8 {
+            grid-column: 3/ span 2 ;
+            grid-row: 3 /span 1;
+        }
+        
+       img.item9 {
+            grid-column: 1/ span 2 ;
+            grid-row: 3 /span 1;
+            height: 300px;
+
+        }
+        
+
+       
+
+       
+
+        
+    </style>
+</head>
+
+<body>
+
+    
+    <div class="grid-container">
+
+        <img src="https://i.pinimg.com/1200x/fb/75/61/fb75614f0d50ab12e57367fb6aa465e2.jpg" class="item1">
+        <img src="https://i.pinimg.com/1200x/69/0c/ac/690cac1d3b5d2141802d7eee03a63211.jpg" class="item2">
+        <img src="https://i.pinimg.com/736x/a6/da/6b/a6da6bf77785e55faf50ab81bf274458.jpg" class="item3">
+        <img src="https://i.pinimg.com/736x/57/b4/74/57b474a93a5abb0f6ee1e868077d5a56.jpg" class="item4">
+        <img src="https://i.pinimg.com/1200x/7d/08/55/7d0855dbe6061abc3521d088d98c7d9b.jpg" class="item5">
+        <img src="https://i.pinimg.com/736x/f4/90/6b/f4906b115be825986df5122721a84a73.jpg" class="item6">
+        <img src="https://i.pinimg.com/1200x/a9/f6/d8/a9f6d842e7b783061129ba09ae696955.jpg" class="item7">
+        <img src="https://i.pinimg.com/1200x/0d/bd/dd/0dbddd7ca72500c2ddfb8e589f0c85fd.jpg" class="item8">
+        <img src="https://i.pinimg.com/1200x/62/3d/cf/623dcf3ed4a94d40ec47f48977be9cfa.jpg" class="item9">
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: rgb(17, 101, 228);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            height: 100vh;
+        }
+
+        .id-card {
+            width: 300px;
+            height: 500px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ---------- FRONT SIDE ---------- */
+        .front {
+            background: rgb(12, 12, 12);
+            border: 3px solid #2196f3;
+           
+        }
+        .h1{
+            font-size: small;
+            margin-bottom: 80px;
+        }
+
+         .top {
+            background: white;
+            height: 2000px;
+            border-bottom-left-radius: 80% 160px;
+            border-bottom-right-radius: 80% 160px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            position: relative;
+            z-index: 2;
+        }
+        
+       .profile-pic {
+            position: absolute;
+            bottom: 5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 2px solid rgb(37, 132, 233);
+            background: url('https://i.pinimg.com/736x/7e/46/c6/7e46c6d2798eff446b365c5246f4c9ca.jpg') no-repeat center/cover;
+        }
+       
+        
+         .bottom {
+            background: #0d0d0d;
+            height: 37%;
+            margin-top: -20px;
+            border-top-left-radius:  40px 45% 60px;
+            border-top-right-radius: 40px  45% 60px;
+            padding-top: 60px;
+            color: white;
+            text-align: center;
+        }
+
+        .bottom h2 {
+            font-size: 20px;
+            color: white;
+        }
+
+        .bottom h2 span {
+            color: #2196f3;
+        }
+
+        .bottom h4 {
+          
+            color: #ccc;
+            font-weight: 200;
+        }
+
+        .info {
+           
+            font-size: 13px;
+            text-align: left;
+            padding: 0 30px;
+            line-height: 1.8;
+            color: #bbb;
+        }
+
+        .front-content {
+        
+            text-align: center;
+            padding: 10px 20px;
+        }
+
+        .front-content h2 {
+            font-size: 20px;
+            
+            color: #e8ebef;
+        }
+
+        .front-content h4 {
+            margin: 0;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .info {
+            margin-top: 15px;
+            text-align: left;
+            font-size: 14px;
+            color: #333;
+            padding: 0 25px;
+            line-height: 1.6;
+        }
+
+        .barcode {
+            text-align: center;
+            margin-top: auto;
+            padding-bottom: 15px;
+        }
+
+        .barcode img {
+            width: 150px;
+        }
+        
+
+        /* ---------- BACK SIDE ---------- */
+        .back {
+            background: white;
+            border: 3px solid #2196f3;
+            display: flex;
+            flex-direction: column;
+        }
+
+         
+            
+    </style>
+</head>
+
+<body>
+
+    <!-- FRONT SIDE -->
+    <div class="id-card front">
+        <div class="top">
+            <div class="h1">
+    <span>   <h1> <img src="https://i.pinimg.com/1200x/4b/9f/48/4b9f483b866f2d211e78a0db6044376f.jpg" height="50px" width="40px"
+         style="margin-top: 20px;">   GRAPICSFamily</h1></span>
+            </div>
+           
+            <div class="profile-pic"></div>
+        </div>
+    <div class="bottom">
+            <h2><span style="color:#0d47a1;">ADI</span> BARBU</h2>
+            <h4><span style="color: #aaa8a8;">Graphic Designer</span></h4>
+           
+            <div class="info">
+                <p><b>ID No:</b> 0000012345678910</p>
+                <p><b>Phone:</b> +880 1931 034992</p>
+                <p><b>Blood:</b> B+</p>
+            </div>
+        </div>
+        <div class="barcode">
+            <img src="images/download (3).png" height="50px" width="100px"
+                alt="Barcode">
+                </div>
+        </div>
+    
+
+    <!-- BACK SIDE -->
+    <div class="id-card back">
+        <div class="top2">
+            <h3>GRAPHICS FAMILY</h3>
+            
+            <p>contact@graphicsfamily.com</p>
+            <p>www.graphicsfamily.com</p>
+            <p>245 North 13th street.office 103 Los Angeles</p>
+        </div>
+        <div class="bottom2">
+            <h4>Terms and Conditions:</h4>
+            <ul>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+            </ul>
+        </div>
+        <div class="back-footer">
+            <span><b>Issue:</b> 01/02/20</span>
+            <span><b>Expire:</b> 01/02/25</span>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,209 @@
+Q1. What do you mean by format specifier in 'C' programming ?
+
+👉 Format specifier batata hai ki variable ka data type kya hai aur usko kaise print/input karna hai.
+
+Example:
+
+%d → integer
+
+%f → float
+
+%c → character
+
+%s → string
+
+
+
+
+---
+
+Q2. What do you mean by type casting referring to Python code ?
+
+👉 Type casting = ek data type ko dusre me convert karna.
+Python example:
+
+age = int(input("Enter age: "))
+
+Yahaan input() string return karta hai, lekin int() use karke usko integer me convert kiya.
+
+
+---
+
+Q3. Referring to 'C', if there is single line statement in conditional block is {...} needed?
+
+👉 Nahi. Agar sirf 1 line ka statement ho to { } zaroori nahi.
+
+if(a>0)
+    printf("Positive");
+
+Agar multiple lines ho tab { } use karna zaroori hai.
+
+
+---
+
+Q4. What is the significance of Header file, referring to C code?
+
+👉 Header file me predefined functions aur macros hote hain.
+Example: #include <stdio.h> me input-output ke functions hote hain (printf, scanf).
+
+
+---
+
+Q5. Why in C code main() function returns integer and return 0 is the last statement?
+
+👉 main() ka return value operating system ko batata hai:
+
+return 0; → program successfully run hua.
+
+return non-zero; → error hua.
+
+
+
+---
+
+Q6. What is the significance of & (Address of operator) in 'C'?
+
+👉 & operator variable ka memory address deta hai.
+Example:
+
+scanf("%d", &a);
+
+&a → variable a ka address.
+
+
+---
+
+Q7. What is the difference between #include <stdio.h> and #include "stdio.h"?
+ 
+< > → compiler system directories me header file search karega.
+
+" " → compiler current folder me pehle search karega, phir system directories me.
+
+
+
+---
+
+Q8. What is ; operator called as in 'C'?
+
+👉 ; is called statement terminator.
+Har statement end karne ke liye use hota hai.
+Example:
+
+int a = 10;
+
+
+---
+
+Q9. What is difference between char *address , char address[20] ?
+
+char *address; → pointer hai jo ek string ka address store karega.
+
+char address[20]; → ek array hai jisme 20 characters store kar sakte ho.
+
+
+
+---
+
+Q10. What is the difference between keyword and function?
+
+Keywords → reserved words (data types ya control statements). Example: int, char, if.
+
+Functions → specific task karne ke liye likhe gaye code blocks. Example: printf(), scanf().
+
+
+
+---
+
+Q11. Explain significance of \n, \t referring to C, how to manage this using Python.
+
+\n → new line
+
+\t → tab space
+
+
+C Example:
+
+printf("Hello\nWorld");
+
+Python Example:
+
+print("Hello\nWorld")
+print("Hello\tWorld")
+
+
+---
+
+Q12. C, Python are the compilers. Explain the features of Compilers. Difference between compiler and interpreter.
+
+👉 Actually:
+
+C → Compiler based language
+
+Python → Interpreter based language
+
+
+Compiler:
+
+Pure program ek sath translate karta hai (source code → machine code).
+
+Fast execution. Example: C.
+
+
+Interpreter:
+
+Line by line translate karta hai.
+
+Execution thoda slow hota hai. Example: Python.
+
+
+
+---
+
+Q13. What is difference between %d, %ld, %f, %e, %g, %lf ?
+
+%d → integer
+
+%ld → long integer
+
+%f → float (decimal number)
+
+%lf → double (large float)  
+
+%e → float in scientific notation (1.23e+02)
+
+%g → automatically %f ya %e use karega (jo short ho).
+
+
+
+---
+
+Q14. What is numeric range of int, long int, float referring to C?
+
+(Ye system pe depend karta hai, lekin approx:)
+
+int → -32,768 to 32,767 (16-bit) OR -2,147,483,648 to 2,147,483,647 (32-bit)
+
+long int → aur bada range (at least -2^31 to 2^31-1)
+
+float → approx 3.4 × 10^-38 to 3.4 × 10^38
+
+
+
+---
+
+Q15. What will the o/p if I use %f, %.2f, %.0f ?
+
+👉 Ye floating point ka formatting batata hai:
+
+%f → default 6 decimal places.
+Example: 3.141593
+
+%.2f → 2 decimal places.
+Example: 3.14
+
+%.0f → no decimal places (round off).
+Example: 3
+
+
+
+---
